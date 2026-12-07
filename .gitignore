@@ -20,3 +20,6 @@ Desktop.ini
 # Local scratch (Cowork transfer leftovers)
 _to_delete/
 PUBLISH.md
+
+# Claude Code instructions stay local, never on GitHub
+CLAUDE.md
